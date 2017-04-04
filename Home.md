@@ -21,29 +21,48 @@ Low cost
 ### Business Opportunity:
 
 Home (Kitchens or Bathrooms)
+
 Schools/Universities
+
 Commercial/Public 
+
 Hospitals/Healthcare centers
 
 
 ## BOM (Bill of Materials):
 
 Sharp IR Proximity and Range Finder Sensor (10-80 cm)
+
 AC Adapter (Adjustable)
+
 Solenoid Valve for washing machine with two inlet water and one outlet water
+
 Flexible hose or (flexible tube for outlet water) 
+
 Pull flexible hose for washing machine to inlet water (Quantity 2)
+
 Arduino Uno
+
 2-Channel 220V-10A 5V Relay
+
 BCD (74LS49) to 2 digit 7 segment common cathode decoder driver
+
 2 digit 7 segment display common cathode 10 pins only
+
 Push button (Quantity 2)
+
 Connecting wire with 220v (Quantity 2)
+
 Breadboard
+
 Jumpers (male-male and female-male)
+
 PLA for 3D printer
+
 Resistors
+
 Plywood 3mm thickness
+
 Screws 3mm diameter
 
 
@@ -171,6 +190,8 @@ i.e.      42.5 = Step = 255/6
 
 
 Finally, this is the whole Arduino code and the main loop is a master loop that integrated all components together with 2 digit 7 segment display.
+
+`Rania`
 
 `#include <sevenSegmentDisplay.h>
 
@@ -364,18 +385,26 @@ Furthermore, I will design fancy and smart product to open any existing normal f
 ## Applications:
 
 Home (Kitchens or Bathrooms)
+
 Schools/Universities
+
 Commercial/Public 
+
 Hospitals/Healthcare centers
 
 
 ## Features:
 
 Easy to use, easier to install
+
 Water conservation of up to 70 %
+
 Low cost
+
 Save money on water bills and energy consumption
+
 Easy to Maintain and Service
+
 Hygienic solution that no diseases, more bacteria or viruses can spread 
 
 
