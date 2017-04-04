@@ -1,4 +1,4 @@
-``# Smart Faucet (Water Tap)
+# Smart Faucet (Water Tap)
 
 ## The idea:
 
